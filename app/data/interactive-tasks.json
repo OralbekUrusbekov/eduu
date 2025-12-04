@@ -1,0 +1,756 @@
+{
+  "tasks": [
+    {
+      "taskId": "adhd-q1l2-t1",
+      "taskType": "soundMatching",
+      "components": {
+        "audio": "/audio/tasks/adhd-q1l2-t1.mp3",
+        "options": [
+          { "id": "opt1", "image": "/placeholder.svg?height=150&width=150", "label": "сынып", "isCorrect": true },
+          { "id": "opt2", "image": "/placeholder.svg?height=150&width=150", "label": "кітапхана", "isCorrect": false },
+          { "id": "opt3", "image": "/placeholder.svg?height=150&width=150", "label": "асхана", "isCorrect": false }
+        ],
+        "feedbackPositive": "Өте жақсы! Дұрыс тапсырма орындалды!",
+        "feedbackNegative": "Тағы бір рет көріңіз. Аудионы тыңдаңыз."
+      }
+    },
+    {
+      "taskId": "adhd-q1l2-t2",
+      "taskType": "dragAndDrop",
+      "components": {
+        "items": [
+          {
+            "id": "item1",
+            "text": "қалам",
+            "category": "оқу құралдары",
+            "image": "/placeholder.svg?height=100&width=100"
+          },
+          {
+            "id": "item2",
+            "text": "дәптер",
+            "category": "оқу құралдары",
+            "image": "/placeholder.svg?height=100&width=100"
+          },
+          {
+            "id": "item3",
+            "text": "доп",
+            "category": "ойын құралдары",
+            "image": "/placeholder.svg?height=100&width=100"
+          }
+        ],
+        "dropZones": [{ "id": "zone1", "label": "оқу құралдары" }, { "id": "zone2", "label": "ойын құралдары" }],
+        "feedbackPositive": "Керемет! Дұрыс топтастырдыңыз!",
+        "feedbackNegative": "Тағы бір рет ойланып көріңіз."
+      }
+    },
+    {
+      "taskId": "adhd-q1l2-t3",
+      "taskType": "memoryGame",
+      "components": {
+        "cards": [
+          { "id": "card1", "image": "/placeholder.svg?height=100&width=100", "pair": "card2" },
+          { "id": "card2", "image": "/placeholder.svg?height=100&width=100", "pair": "card1" },
+          { "id": "card3", "image": "/placeholder.svg?height=100&width=100", "pair": "card4" },
+          { "id": "card4", "image": "/placeholder.svg?height=100&width=100", "pair": "card3" }
+        ],
+        "gridSize": "2x2",
+        "feedbackPositive": "Тамаша! Барлық жұптарды таптыңыз!",
+        "feedbackNegative": "Тағы бір рет көріңіз."
+      }
+    },
+    {
+      "taskId": "adhd-q1l2-t4",
+      "taskType": "clickableImage",
+      "components": {
+        "backgroundImage": "/placeholder.svg?height=400&width=600",
+        "clickableItems": [
+          { "id": "item1", "name": "қалам", "x": 150, "y": 100, "width": 80, "height": 80 },
+          { "id": "item2", "name": "өшіргіш", "x": 300, "y": 150, "width": 60, "height": 60 },
+          { "id": "item3", "name": "сызғыш", "x": 450, "y": 200, "width": 100, "height": 40 }
+        ],
+        "feedbackPositive": "Өте жақсы! Барлық заттарды таптыңыз!",
+        "feedbackNegative": "Тағы бір рет іздеңіз."
+      }
+    },
+    {
+      "taskId": "speech-q1l2-t1",
+      "taskType": "pronunciation",
+      "components": {
+        "words": [
+          { "word": "сынып", "audioUrl": "/audio/words/synyp.mp3", "syllables": ["сы", "нып"] },
+          { "word": "кітап", "audioUrl": "/audio/words/kitap.mp3", "syllables": ["кі", "тап"] },
+          { "word": "дәптер", "audioUrl": "/audio/words/dapter.mp3", "syllables": ["дәп", "тер"] }
+        ],
+        "recordingEnabled": true,
+        "feedbackPositive": "Өте жақсы айттыңыз!",
+        "feedbackNegative": "Тағы бір рет тыңдап, айтып көріңіз."
+      }
+    },
+    {
+      "taskId": "speech-q1l2-t2",
+      "taskType": "syllableBreak",
+      "components": {
+        "word": "мұғалім",
+        "correctSyllables": ["мұ", "ға", "лім"],
+        "audioUrl": "/audio/words/mugalim.mp3",
+        "feedbackPositive": "Керемет! Буындарды дұрыс бөлдіңіз!",
+        "feedbackNegative": "Тағы бір рет көріңіз."
+      }
+    },
+    {
+      "taskId": "speech-q1l2-t3",
+      "taskType": "letterRecognition",
+      "components": {
+        "targetLetter": "м",
+        "audioUrl": "/audio/sounds/sound-m.mp3",
+        "displayImage": "/placeholder.svg?height=200&width=200",
+        "options": ["м", "н", "б", "п"],
+        "feedbackPositive": "Өте жақсы! Дұрыс әріпті таптыңыз!",
+        "feedbackNegative": "Аудионы тыңдап, қайтадан көріңіз."
+      }
+    },
+    {
+      "taskId": "speech-q1l2-t4",
+      "taskType": "sentenceBuilding",
+      "components": {
+        "words": ["Бұл", "менің", "мектебім"],
+        "correctSentence": "Бұл менің мектебім",
+        "feedbackPositive": "Тамаша! Сөйлемді дұрыс құрастырдыңыз!",
+        "feedbackNegative": "Сөздердің ретін өзгертіп көріңіз."
+      }
+    },
+    {
+      "taskId": "speech-q1l2-t5",
+      "taskType": "repeatPhrase",
+      "components": {
+        "phrase": "Мен мектепте кітап оқимын",
+        "audioUrl": "/audio/phrases/phrase-reading.mp3",
+        "recordingEnabled": true,
+        "feedbackPositive": "Керемет! Дұрыс қайталадыңыз!",
+        "feedbackNegative": "Тағы бір рет тыңдап, қайталап көріңіз."
+      }
+    },
+    {
+      "taskId": "hearing-q1l2-t1",
+      "taskType": "visualAudioMatch",
+      "components": {
+        "mainImage": "/placeholder.svg?height=300&width=400",
+        "audio": "/audio/tasks/hearing-q1l2-t1.mp3",
+        "options": [
+          { "id": "opt1", "text": "парта", "image": "/placeholder.svg?height=150&width=150", "isCorrect": true },
+          { "id": "opt2", "text": "орындық", "image": "/placeholder.svg?height=150&width=150", "isCorrect": false },
+          { "id": "opt3", "text": "тақта", "image": "/placeholder.svg?height=150&width=150", "isCorrect": false }
+        ],
+        "feedbackPositive": "Өте жақсы! Дұрыс таптыңыз!",
+        "feedbackNegative": "Суретті мұқият қарап, аудионы тыңдаңыз."
+      }
+    },
+    {
+      "taskId": "hearing-q1l2-t2",
+      "taskType": "readingComprehension",
+      "components": {
+        "text": "Сыныпта көп оқу құралдары бар. Парталарда кітаптар, дәптерлер және қаламдар жатыр.",
+        "audioUrl": "/audio/tasks/hearing-q1l2-t2.mp3",
+        "question": "Парталарда не жатыр?",
+        "options": [
+          { "id": "opt1", "text": "Оқу құралдары", "isCorrect": true },
+          { "id": "opt2", "text": "Ойыншықтар", "isCorrect": false },
+          { "id": "opt3", "text": "Тамақ", "isCorrect": false }
+        ],
+        "feedbackPositive": "Керемет! Мәтінді түсіндіңіз!",
+        "feedbackNegative": "Мәтінді қайта оқып көріңіз."
+      }
+    },
+    {
+      "taskId": "hearing-q1l2-t3",
+      "taskType": "matching",
+      "components": {
+        "pairs": [
+          { "word": "сынып", "image": "/placeholder.svg?height=100&width=100" },
+          { "word": "кітап", "image": "/placeholder.svg?height=100&width=100" },
+          { "word": "дәптер", "image": "/placeholder.svg?height=100&width=100" }
+        ],
+        "feedbackPositive": "Тамаша! Барлық жұптарды таптыңыз!",
+        "feedbackNegative": "Тағы бір рет көріңіз."
+      }
+    },
+    {
+      "taskId": "hearing-q1l2-t4",
+      "taskType": "tracing",
+      "components": {
+        "canvasSize": { "width": 600, "height": 400 },
+        "brushColor": "#2563EB",
+        "brushSize": 5,
+        "tracingImage": "/placeholder.svg?height=400&width=600",
+        "feedbackPositive": "Керемет жазу!",
+        "feedbackNegative": "Қайталап жазыңыз."
+      }
+    },
+    {
+      "taskId": "intel-q1l2-t1",
+      "taskType": "simpleMatching",
+      "components": {
+        "pairs": [
+          { "id": "pair1", "image": "/placeholder.svg?height=100&width=100", "match": "pair2" },
+          { "id": "pair2", "image": "/placeholder.svg?height=100&width=100", "match": "pair1" },
+          { "id": "pair3", "image": "/placeholder.svg?height=100&width=100", "match": "pair4" },
+          { "id": "pair4", "image": "/placeholder.svg?height=100&width=100", "match": "pair3" }
+        ],
+        "feedbackPositive": "Өте жақсы! Бірдей суреттерді таптыңыз!",
+        "feedbackNegative": "Тағы бір рет көріңіз."
+      }
+    },
+    {
+      "taskId": "intel-q1l2-t2",
+      "taskType": "colorRecognition",
+      "components": {
+        "targetColor": "көк",
+        "audioUrl": "/audio/tasks/intel-q1l2-t2.mp3",
+        "options": [
+          { "color": "blue", "name": "көк", "hex": "#0000FF", "isCorrect": true },
+          { "color": "red", "name": "қызыл", "hex": "#FF0000", "isCorrect": false },
+          { "color": "yellow", "name": "сары", "hex": "#FFFF00", "isCorrect": false }
+        ],
+        "feedbackPositive": "Керемет! Дұрыс түсті таптыңыз!",
+        "feedbackNegative": "Аудионы тыңдап, қайтадан көріңіз."
+      }
+    },
+    {
+      "taskId": "intel-q1l2-t3",
+      "taskType": "counting",
+      "components": {
+        "objectImage": "/placeholder.svg?height=300&width=400",
+        "objectCount": 5,
+        "objectName": "кітап",
+        "audioUrl": "/audio/tasks/intel-q1l2-t3.mp3",
+        "options": [3, 4, 5, 6],
+        "feedbackPositive": "Тамаша! Дұрыс санадыңыз!",
+        "feedbackNegative": "Қайтадан санап көріңіз."
+      }
+    },
+    {
+      "taskId": "emo-q1l2-t1",
+      "taskType": "emotionRecognition",
+      "components": {
+        "targetEmotion": "ашулы",
+        "mainImage": "/placeholder.svg?height=300&width=400",
+        "audioUrl": "/audio/tasks/emo-q1l2-t1.mp3",
+        "options": [
+          { "emotion": "ашулы", "image": "/placeholder.svg?height=100&width=100", "isCorrect": true },
+          { "emotion": "қуанышты", "image": "/placeholder.svg?height=100&width=100", "isCorrect": false },
+          { "emotion": "таңғалған", "image": "/placeholder.svg?height=100&width=100", "isCorrect": false }
+        ],
+        "feedbackPositive": "Керемет! Эмоцияны дұрыс таныдыңыз!",
+        "feedbackNegative": "Бет-әлпетті мұқият қараңыз."
+      }
+    },
+    {
+      "taskId": "emo-q1l2-t2",
+      "taskType": "socialSituation",
+      "components": {
+        "situation": "Сыныптасың сабақты түсінбей жатыр. Сен не істейсің?",
+        "situationImage": "/placeholder.svg?height=300&width=400",
+        "audioUrl": "/audio/tasks/emo-q1l2-t2.mp3",
+        "options": [
+          { "action": "Түсіндіріп беремін", "image": "/placeholder.svg?height=100&width=100", "isCorrect": true },
+          { "action": "Мазақ етемін", "image": "/placeholder.svg?height=100&width=100", "isCorrect": false },
+          { "action": "Елемеймін", "image": "/placeholder.svg?height=100&width=100", "isCorrect": false }
+        ],
+        "feedbackPositive": "Өте жақсы таңдау! Сен көмекші досс екенсің!",
+        "feedbackNegative": "Тағы бір рет ойланып көріңіз."
+      }
+    },
+    {
+      "taskId": "emo-q1l2-t3",
+      "taskType": "breathingExercise",
+      "components": {
+        "duration": 60,
+        "breathingPattern": "4-4-4",
+        "audioUrl": "/audio/tasks/emo-q1l2-t3.mp3",
+        "animationUrl": "/animations/breathing-circle.json",
+        "instructions": "Шеңберді бақылап, тыныс алыңыз",
+        "feedbackPositive": "Тамаша! Тынышталдыңыз!",
+        "feedbackNegative": null
+      }
+    },
+    {
+      "taskId": "emo-q1l2-t4",
+      "taskType": "positiveAffirmation",
+      "components": {
+        "affirmation": "Мен тырысамын және ​жетістікке жетемін.",
+        "audioUrl": "/audio/tasks/emo-q1l2-t4.mp3",
+        "backgroundImage": "/placeholder.svg?height=300&width=400",
+        "recordingEnabled": true,
+        "feedbackPositive": "Керемет! Оңтайлы ойлаңыз!",
+        "feedbackNegative": null
+      }
+    },
+    {
+      "taskId": "gift-q1l2-t1",
+      "taskType": "advancedMatching",
+      "components": {
+        "matchType": "category",
+        "pairs": [
+          { "word1": "кітап", "word2": "оқу құралы" },
+          { "word1": "доп", "word2": "ойын құралы" },
+          { "word1": "парта", "word2": "жиһаз" }
+        ],
+        "feedbackPositive": "Керемет! Категорияларды дұрыс анықтадыңыз!",
+        "feedbackNegative": "Заттардың қай топқа жататынын ойланыңыз."
+      }
+    },
+    {
+      "taskId": "gift-q1l2-t2",
+      "taskType": "patternRecognition",
+      "components": {
+        "pattern": ["кітап", "дәптер", "қалам", "?"],
+        "patternType": "category",
+        "options": ["сызғыш", "доп", "орындық", "тақта"],
+        "correctAnswer": "сызғыш",
+        "feedbackPositive": "Тамаша! Заңдылықты таптыңыз!",
+        "feedbackNegative": "Барлық заттардың ұқсастығын табыңыз."
+      }
+    },
+    {
+      "taskId": "gift-q1l2-t3",
+      "taskType": "creativeWriting",
+      "components": {
+        "images": [
+          "/placeholder.svg?height=150&width=150",
+          "/placeholder.svg?height=150&width=150",
+          "/placeholder.svg?height=150&width=150"
+        ],
+        "minimumSentences": 4,
+        "promptText": "Суреттер бойынша мектеп туралы әңгіме құрастырыңыз",
+        "feedbackPositive": "Өте шығармашылық әңгіме!",
+        "feedbackNegative": "Тағы екі сөйлем қосыңыз."
+      }
+    },
+    {
+      "taskId": "gift-q1l2-t4",
+      "taskType": "mathProblem",
+      "components": {
+        "problem": "Мектепте 3 сынып бар. Әр сыныпта 25 оқушы. Барлығы қанша оқушы?",
+        "problemImage": "/placeholder.svg?height=300&width=400",
+        "options": ["50", "65", "75", "80"],
+        "correctAnswer": "75",
+        "showWorkSpace": true,
+        "feedbackPositive": "Керемет! Есепті дұрыс шештіңіз!",
+        "feedbackNegative": "Көбейту амалын қолданып көріңіз."
+      }
+    },
+    {
+      "taskId": "gift-q1l2-t5",
+      "taskType": "vocabularyExtension",
+      "components": {
+        "word": "үлкен",
+        "synonyms": ["ірі", "зор", "үйірме"],
+        "antonyms": ["кіші", "шағын"],
+        "audioUrl": "/audio/tasks/gift-q1l2-t5.mp3",
+        "feedbackPositive": "Тамаша! Сөздік қорыңыз кең!",
+        "feedbackNegative": "Тағы бір рет ойланып көріңіз."
+      }
+    },
+    {
+      "taskId": "gift-q1l2-t6",
+      "taskType": "openEndedQuestion",
+      "components": {
+        "topic": "Мектептегі ең қызықты сабақ",
+        "questionPrompts": ["Неліктен ол қызықты?", "Не үйрендіңіз?", "Басқалармен бөліссеңіз?"],
+        "minimumWords": 25,
+        "feedbackPositive": "Қызықты пікір білдірдіңіз!",
+        "feedbackNegative": "Толығырақ жазып көріңіз."
+      }
+    },
+    {
+      "taskId": "adhd-q1l1-t1",
+      "taskType": "soundMatching",
+      "components": {
+        "audio": "/audio/tasks/adhd-q1l1-t1.mp3",
+        "options": [
+          {
+            "id": "opt1",
+            "image": "/placeholder.svg?height=150&width=150",
+            "label": "оқушы",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "image": "/placeholder.svg?height=150&width=150",
+            "label": "мұғалім",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "image": "/placeholder.svg?height=150&width=150",
+            "label": "мектеп",
+            "isCorrect": false
+          }
+        ],
+        "feedbackPositive": "Өте жақсы! Дұрыс тапсырма орындалды!",
+        "feedbackNegative": "Тағы бір рет көріңіз. Аудионы тыңдаңыз."
+      }
+    },
+    {
+      "taskId": "adhd-q1l1-t2",
+      "taskType": "sequencing",
+      "components": {
+        "items": [
+          { "id": "seq1", "text": "Түрып, жуыну", "order": 1 },
+          { "id": "seq2", "text": "Киініп, дайындалу", "order": 2 },
+          { "id": "seq3", "text": "Таңғы ас ішу", "order": 3 },
+          { "id": "seq4", "text": "Мектепке жору", "order": 4 }
+        ],
+        "feedbackPositive": "Керемет! Дұрыс ретпен орналастырдыңыз!",
+        "feedbackNegative": "Тағы бір рет ойланып көріңіз."
+      }
+    },
+    {
+      "taskId": "adhd-q1l1-t3",
+      "taskType": "soundMatching",
+      "components": {
+        "audio": "/audio/tasks/adhd-q1l1-t3.mp3",
+        "options": [
+          {
+            "id": "opt1",
+            "image": "/placeholder.svg?height=150&width=150",
+            "label": "сынып",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "image": "/placeholder.svg?height=150&width=150",
+            "label": "ойын алаңы",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "image": "/placeholder.svg?height=150&width=150",
+            "label": "асхана",
+            "isCorrect": false
+          }
+        ],
+        "feedbackPositive": "Керемет! Дұрыс жауап!",
+        "feedbackNegative": "Тағы бір рет тыңдаңыз."
+      }
+    },
+    {
+      "taskId": "adhd-q1l1-t4",
+      "taskType": "clickableImage",
+      "components": {
+        "backgroundImage": "/placeholder.svg?height=400&width=600",
+        "clickableItems": [
+          { "id": "item1", "name": "тақта", "x": 200, "y": 100, "width": 100, "height": 60 },
+          { "id": "item2", "name": "парта", "x": 350, "y": 250, "width": 80, "height": 80 },
+          { "id": "item3", "name": "кітап", "x": 400, "y": 300, "width": 50, "height": 40 }
+        ],
+        "feedbackPositive": "Тамаша! Барлық заттарды таптыңыз!",
+        "feedbackNegative": "Тағы бір рет іздеңіз."
+      }
+    },
+    {
+      "taskId": "speech-q1l1-t1",
+      "taskType": "pronunciation",
+      "components": {
+        "words": [
+          { "word": "оқушы", "audioUrl": "/audio/words/okushy.mp3", "syllables": ["о", "қу", "шы"] },
+          { "word": "мектеп", "audioUrl": "/audio/words/mektep.mp3", "syllables": ["мек", "теп"] },
+          { "word": "сәлем", "audioUrl": "/audio/words/salem.mp3", "syllables": ["сә", "лем"] }
+        ],
+        "recordingEnabled": true,
+        "feedbackPositive": "Өте жақсы айттыңыз!",
+        "feedbackNegative": "Тағы бір рет тыңдап, айтып көріңіз."
+      }
+    },
+    {
+      "taskId": "speech-q1l1-t2",
+      "taskType": "syllableBreak",
+      "components": {
+        "word": "балалар",
+        "correctSyllables": ["ба", "ла", "лар"],
+        "audioUrl": "/audio/words/balalar.mp3",
+        "feedbackPositive": "Керемет! Буындарды дұрыс бөлдіңіз!",
+        "feedbackNegative": "Тағы бір рет көріңіз."
+      }
+    },
+    {
+      "taskId": "speech-q1l1-t3",
+      "taskType": "letterRecognition",
+      "components": {
+        "targetLetter": "а",
+        "audioUrl": "/audio/sounds/sound-a.mp3",
+        "displayImage": "/placeholder.svg?height=200&width=200",
+        "options": ["а", "о", "ұ", "е"],
+        "feedbackPositive": "Өте жақсы! Дұрыс әріпті таптыңыз!",
+        "feedbackNegative": "Аудионы тыңдап, қайтадан көріңіз."
+      }
+    },
+    {
+      "taskId": "speech-q1l1-t4",
+      "taskType": "sentenceBuilding",
+      "components": {
+        "words": ["Мен", "оқушымын", "мектепте"],
+        "correctSentence": "Мен мектепте оқушымын",
+        "feedbackPositive": "Тамаша! Сөйлемді дұрыс құрастырдыңыз!",
+        "feedbackNegative": "Сөздердің ретін өзгертіп көріңіз."
+      }
+    },
+    {
+      "taskId": "speech-q1l1-t5",
+      "taskType": "repeatPhrase",
+      "components": {
+        "phrase": "Мен бірінші сынып оқушысымын",
+        "audioUrl": "/audio/phrases/phrase-student.mp3",
+        "recordingEnabled": true,
+        "feedbackPositive": "Керемет! Дұрыс қайталадыңыз!",
+        "feedbackNegative": "Тағы бір рет тыңдап, қайталап көріңіз."
+      }
+    },
+    {
+      "taskId": "hearing-q1l1-t1",
+      "taskType": "visualAudioMatch",
+      "components": {
+        "mainImage": "/placeholder.svg?height=300&width=400",
+        "audio": "/audio/tasks/hearing-q1l1-t1.mp3",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "оқушы",
+            "image": "/placeholder.svg?height=150&width=150",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "мұғалім",
+            "image": "/placeholder.svg?height=150&width=150",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "директор",
+            "image": "/placeholder.svg?height=150&width=150",
+            "isCorrect": false
+          }
+        ],
+        "feedbackPositive": "Өте жақсы! Дұрыс таптыңыз!",
+        "feedbackNegative": "Суретті мұқият қарап, аудионы тыңдаңыз."
+      }
+    },
+    {
+      "taskId": "hearing-q1l1-t2",
+      "taskType": "readingComprehension",
+      "components": {
+        "text": "Мектепте оқушылар сабақ оқиды. Олар парталарда отырады. Мұғалім тақтада жазады.",
+        "audioUrl": "/audio/tasks/hearing-q1l1-t2.mp3",
+        "options": [
+          { "id": "opt1", "image": "/placeholder.svg?height=150&width=150", "isCorrect": true },
+          { "id": "opt2", "image": "/placeholder.svg?height=150&width=150", "isCorrect": false },
+          { "id": "opt3", "image": "/placeholder.svg?height=150&width=150", "isCorrect": false }
+        ],
+        "feedbackPositive": "Керемет! Мәтінді түсіндіңіз!",
+        "feedbackNegative": "Мәтінді қайта оқып көріңіз."
+      }
+    },
+    {
+      "taskId": "hearing-q1l1-t3",
+      "taskType": "matching",
+      "components": {
+        "pairs": [
+          { "word": "кітап", "image": "/placeholder.svg?height=100&width=100" },
+          { "word": "дәптер", "image": "/placeholder.svg?height=100&width=100" },
+          { "word": "қалам", "image": "/placeholder.svg?height=100&width=100" }
+        ],
+        "feedbackPositive": "Тамаша! Барлық жұптарды таптыңыз!",
+        "feedbackNegative": "Тағы бір рет көріңіз."
+      }
+    },
+    {
+      "taskId": "hearing-q1l1-t4",
+      "taskType": "tracing",
+      "components": {
+        "canvasSize": { "width": 600, "height": 400 },
+        "brushColor": "#DC2626",
+        "brushSize": 5,
+        "tracingImage": "/placeholder.svg?height=400&width=600",
+        "feedbackPositive": "Керемет жазу!",
+        "feedbackNegative": "Қайталап жазыңыз."
+      }
+    },
+    {
+      "taskId": "intel-q1l1-t1",
+      "taskType": "simpleMatching",
+      "components": {
+        "pairs": [
+          { "id": "pair1", "image": "/placeholder.svg?height=100&width=100" },
+          { "id": "pair2", "image": "/placeholder.svg?height=100&width=100" }
+        ],
+        "feedbackPositive": "Өте жақсы! Бірдей суреттерді таптыңыз!",
+        "feedbackNegative": "Тағы бір рет көріңіз."
+      }
+    },
+    {
+      "taskId": "intel-q1l1-t2",
+      "taskType": "colorRecognition",
+      "components": {
+        "targetColor": "қызыл",
+        "audioUrl": "/audio/tasks/intel-q1l1-t2.mp3",
+        "options": [
+          { "color": "red", "name": "қызыл", "hex": "#FF0000", "isCorrect": true },
+          { "color": "blue", "name": "көк", "hex": "#0000FF", "isCorrect": false },
+          { "color": "green", "name": "жасыл", "hex": "#00FF00", "isCorrect": false }
+        ],
+        "feedbackPositive": "Керемет! Дұрыс түсті таптыңыз!",
+        "feedbackNegative": "Аудионы тыңдап, қайтадан көріңіз."
+      }
+    },
+    {
+      "taskId": "intel-q1l1-t3",
+      "taskType": "counting",
+      "components": {
+        "objectImage": "/placeholder.svg?height=300&width=400",
+        "objectCount": 3,
+        "objectName": "алма",
+        "audioUrl": "/audio/tasks/intel-q1l1-t3.mp3",
+        "options": [1, 2, 3, 4],
+        "feedbackPositive": "Тамаша! Дұрыс санадыңыз!",
+        "feedbackNegative": "Қайтадан санап көріңіз."
+      }
+    },
+    {
+      "taskId": "emo-q1l1-t1",
+      "taskType": "emotionRecognition",
+      "components": {
+        "targetEmotion": "қуанышты",
+        "mainImage": "/placeholder.svg?height=300&width=400",
+        "audioUrl": "/audio/tasks/emo-q1l1-t1.mp3",
+        "options": [
+          { "emotion": "қуанышты", "image": "/placeholder.svg?height=100&width=100", "isCorrect": true },
+          { "emotion": "қайғылы", "image": "/placeholder.svg?height=100&width=100", "isCorrect": false },
+          { "emotion": "ашулы", "image": "/placeholder.svg?height=100&width=100", "isCorrect": false }
+        ],
+        "feedbackPositive": "Керемет! Эмоцияны дұрыс таныдыңыз!",
+        "feedbackNegative": "Бет-әлпетті мұқият қараңыз."
+      }
+    },
+    {
+      "taskId": "emo-q1l1-t2",
+      "taskType": "socialSituation",
+      "components": {
+        "situation": "Досың парталарын құлатып алды. Сен не істейсің?",
+        "situationImage": "/placeholder.svg?height=300&width=400",
+        "audioUrl": "/audio/tasks/emo-q1l1-t2.mp3",
+        "options": [
+          { "action": "Көмектесемін", "image": "/placeholder.svg?height=100&width=100", "isCorrect": true },
+          { "action": "Күлемін", "image": "/placeholder.svg?height=100&width=100", "isCorrect": false },
+          { "action": "Көрмеске саламын", "image": "/placeholder.svg?height=100&width=100", "isCorrect": false }
+        ],
+        "feedbackPositive": "Өте жақсы таңдау! Сен жақсы дос екенсің!",
+        "feedbackNegative": "Тағы бір рет ойланып көріңіз."
+      }
+    },
+    {
+      "taskId": "emo-q1l1-t3",
+      "taskType": "breathingExercise",
+      "components": {
+        "duration": 60,
+        "breathingPattern": "4-4-4",
+        "audioUrl": "/audio/tasks/emo-q1l1-t3.mp3",
+        "animationUrl": "/animations/breathing-circle.json",
+        "instructions": "Шеңберді бақылап, тыныс алыңыз",
+        "feedbackPositive": "Тамаша! Тынышталдыңыз!",
+        "feedbackNegative": "Қайтадан көріңіз."
+      }
+    },
+    {
+      "taskId": "emo-q1l1-t4",
+      "taskType": "positiveAffirmation",
+      "components": {
+        "affirmation": "Мен жақсы оқушымын. Мен жаңа нәрселерді үйренемін.",
+        "audioUrl": "/audio/tasks/emo-q1l1-t4.mp3",
+        "backgroundImage": "/placeholder.svg?height=300&width=400",
+        "recordingEnabled": true,
+        "feedbackPositive": "Керемет! Оңтайлы ойлаңыз!",
+        "feedbackNegative": null
+      }
+    },
+    {
+      "taskId": "gift-q1l1-t1",
+      "taskType": "advancedMatching",
+      "components": {
+        "matchType": "synonym",
+        "pairs": [
+          { "word1": "оқушы", "word2": "білім алушы" },
+          { "word1": "мектеп", "word2": "оқу орны" },
+          { "word1": "сабақ", "word2": "сағат" }
+        ],
+        "feedbackPositive": "Керемет! Синонимдерді дұрыс таптыңыз!",
+        "feedbackNegative": "Сөздердің мағынасын ойланып көріңіз."
+      }
+    },
+    {
+      "taskId": "gift-q1l1-t2",
+      "taskType": "patternRecognition",
+      "components": {
+        "pattern": ["мектеп", "сынып", "парта", "?"],
+        "patternType": "logical",
+        "options": ["кітап", "үй", "көше", "дүкен"],
+        "correctAnswer": "кітап",
+        "feedbackPositive": "Тамаша! Заңдылықты таптыңыз!",
+        "feedbackNegative": "Тағы бір рет ойланыңыз."
+      }
+    },
+    {
+      "taskId": "gift-q1l1-t3",
+      "taskType": "creativeWriting",
+      "components": {
+        "images": [
+          "/placeholder.svg?height=150&width=150",
+          "/placeholder.svg?height=150&width=150",
+          "/placeholder.svg?height=150&width=150"
+        ],
+        "minimumSentences": 3,
+        "promptText": "Суреттер бойынша әңгіме құрастырыңыз",
+        "feedbackPositive": "Өте шығармашылық әңгіме!",
+        "feedbackNegative": "Тағы бір сөйлем қосыңыз."
+      }
+    },
+    {
+      "taskId": "gift-q1l1-t4",
+      "taskType": "mathProblem",
+      "components": {
+        "problem": "Сыныпта 20 оқушы бар. 5 оқушы науқас болып қалды. Сабаққа қанша оқушы келді?",
+        "problemImage": "/placeholder.svg?height=300&width=400",
+        "options": ["15", "20", "25", "10"],
+        "correctAnswer": "15",
+        "showWorkSpace": true,
+        "feedbackPositive": "Керемет! Есепті дұрыс шештіңіз!",
+        "feedbackNegative": "Қайтадан санап көріңіз."
+      }
+    },
+    {
+      "taskId": "gift-q1l1-t5",
+      "taskType": "vocabularyExtension",
+      "components": {
+        "word": "жақсы",
+        "synonyms": ["керемет", "тамаша", "ұнамды"],
+        "antonyms": ["жаман", "нашар"],
+        "audioUrl": "/audio/tasks/gift-q1l1-t5.mp3",
+        "feedbackPositive": "Тамаша! Сөздік қорыңыз кең!",
+        "feedbackNegative": "Тағы бір рет ойланып көріңіз."
+      }
+    },
+    {
+      "taskId": "gift-q1l1-t6",
+      "taskType": "openEndedQuestion",
+      "components": {
+        "topic": "Мектептегі бірінші күн",
+        "questionPrompts": ["Неліктен...?", "Қалай...?", "Не болады егер...?"],
+        "minimumWords": 20,
+        "feedbackPositive": "Қызықты сұрақ қойдыңыз!",
+        "feedbackNegative": "Тереңірек ойланып көріңіз."
+      }
+    }
+  ]
+
+  
+}
